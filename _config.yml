@@ -110,7 +110,7 @@ content:
 
           - title: COS Pro 2급
             sub_title: YBM
-            link: "https://www.ybmit.com/test_rec/test_cospro.jsp"
+            link: https://www.ybmit.com/cos_pro/cos_pro_info.jsp
 
           - title: Jetson Nano AI
             sub_title: NVIDIA
