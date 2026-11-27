@@ -1,3 +1,4 @@
+
 <div class="etc-grid">
 
   {% for category in include.content %}
@@ -9,12 +10,22 @@
         {{ category.title }}
       </h3>
 
-
       {% for item in category.items %}
 
         <div class="etc-item">
 
-          <h4>{{ item.title }}</h4>
+          <h4>
+            {% if item.link %}
+              <a href="{{ item.link }}"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="etc-link">
+                {{ item.title }}
+              </a>
+            {% else %}
+              {{ item.title }}
+            {% endif %}
+          </h4>
 
           {% if item.sub_title %}
             <p class="etc-sub-title">
