@@ -108,17 +108,21 @@ content:
           - title: 정보처리기사
             sub_title: 한국산업인력공단
 
-          - title: CosPro 2급
+          - title: COS Pro 2급
             sub_title: YBM
+            link: "https://www.ybmit.com/test_rec/test_cospro.jsp"
 
-          - title: Jetson Nano Ai
-            sub_title: Nvidia
-            
+          - title: Jetson Nano AI
+            sub_title: NVIDIA
+            link: "https://www.nvidia.com/ko-kr/autonomous-machines/embedded-systems/jetson-nano/product-development/"
+
       - title: 논문
         icon: "📄"
         items:
-          - title: 파이썬코드 도용방지를 위한 유사도 분석 도구 구현
+          - title: 파이썬 코드 도용 방지를 위한 유사도 분석 도구 구현
             sub_title: 한국컴퓨터정보학회 학술발표논문집
+            link: "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11926165"
+
 
 
   - title: Portfolio
