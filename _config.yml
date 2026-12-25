@@ -145,8 +145,8 @@ content:
           코드 한 줄씩 조사식 보면서 코드의 실행 흐름, 변수의 값 변화, 메모리 주소와 포인터의 동작 원리를 이해하고 연습하였습니다.<br>
           <br>
           
-           **GitHub Repository**<br>
-           [CppTest - C++ 기본기 학습 코드](https://github.com/new6ie3/CppTest)
+          **GitHub Repository**<br>
+          [CppTest - C++ 기본기 학습 코드](https://github.com/new6ie3/CppTest)
 
         sections:
           - title: C++ 기본기
