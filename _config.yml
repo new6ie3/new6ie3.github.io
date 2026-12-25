@@ -154,6 +154,14 @@ content:
               - 함수와 매개변수 전달
               - 메모리 접근 및 포인터 연산
 
+          - title: 디버깅 학습
+            content: |
+              - 중단점(Breakpoint)을 활용한 코드 분석
+              - 단계별 실행을 통한 코드 흐름 파악
+              - 조사식(Watch)을 활용한 변수의 값 변화 확인
+              - 메모리 주소 및 포인터의 동작 원리 분석
+              - 호출 스택(Call Stack)을 활용한 함수 호출 흐름 파악
+              
               **GitHub Repository**<br>
               [CppTest - C++ 기본기 학습 코드](https://github.com/new6ie3/CppTest)<br>
              
