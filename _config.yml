@@ -143,7 +143,10 @@ content:
          C++ 프로그래밍의 기본기를 다지기 위해 진행한 학습 프로젝트입니다.<br>
          기본 문법부터 구조체, 배열, 포인터, 문자열 등 C++의 핵심 개념을 학습하였습니다.<br>
          디버깅 기능을 활용하여 코드의 실행 흐름, 변수의 값 변화, 메모리 주소 및 포인터의 동작 원리를 이해하는 것을 목표로 하였습니다.<br>
-    
+         
+         **GitHub Repository**<br>
+         [CppTest - C++ 기본기 학습 코드](https://github.com/new6ie3/CppTest)<br>
+         
         sections:
           - title: C++ 기본기
             content: |
@@ -161,9 +164,6 @@ content:
              - 조사식(Watch)을 활용한 변수의 값 변화 확인
              - 메모리 주소 및 포인터의 동작 원리 분석
              - 호출 스택(Call Stack)을 활용한 함수 호출 흐름 파악
-              
-              **GitHub Repository**<br>
-              [CppTest - C++ 기본기 학습 코드](https://github.com/new6ie3/CppTest)<br>
              
 
       - layout: left
