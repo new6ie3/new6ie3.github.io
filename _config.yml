@@ -132,7 +132,7 @@ content:
       - layout: left
         border: weak
         title: C++ 기본기 학습
-        image: /images/projects/C++.png
+        image: /images/projects/Cpp.png
         tags:
           - C++
 
@@ -170,7 +170,7 @@ content:
       - layout: left
         border: weak
         title: 자료구조 & 알고리즘 학습
-        image: /images/projects/C++.png
+        image: /images/projects/data.png
         tags:
           - C++
 
