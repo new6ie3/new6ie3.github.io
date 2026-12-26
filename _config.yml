@@ -228,8 +228,8 @@ content:
           CPU와 GPU 사이의 데이터 전달 과정과 렌더링 파이프라인의 각 단계별 역할을 이해하고, 직접 구현하며 그래픽스의 기초를 학습하였습니다.<br>
           <br>
 
-         **GitHub Repository**<br>
-         [BeginnerDirect3D11 - 레스터라이저 렌더링 파이프라인 학습 코드](https://github.com/new6ie3/BeginnerDirect3D11)<br>
+          **GitHub Repository**<br>
+          [BeginnerDirect3D11 - 레스터라이저 렌더링 파이프라인 학습 코드](https://github.com/new6ie3/BeginnerDirect3D11)<br>
          
         sections:        
           - title: 렌더링 파이프라인
